@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="272dp"
+    android:height="216dp"
+    android:viewportWidth="272"
+    android:viewportHeight="216">
+    <group>
+        <clip-path
+            android:pathData="M8 0H264C268.418 0 272 3.58172 272 8V208C272 212.418 268.418 216 264 216H8C3.58172 216 0 212.418 0 208V8C0 3.58172 3.58172 0 8 0Z" />
+        <path
+            android:pathData="M0 0V216H272V0"
+            android:fillColor="#FFFFFF" />
+        <path
+            android:pathData="M8 0H264C268.418 0 272 3.58172 272 8V208C272 212.418 268.418 216 264 216H8C3.58172 216 0 212.418 0 208V8C0 3.58172 3.58172 0 8 0Z"
+            android:strokeWidth="2"
+            android:strokeColor="#9DACDC" />
+    </group>
+</vector>

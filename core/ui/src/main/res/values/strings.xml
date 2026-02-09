@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Screen titles -->
+    <string name="screen_currencies">Currencies</string>
+    <string name="screen_favorites">Favorites</string>
+    <string name="screen_filter">Filters</string>
+    
+    <!-- Filter screen -->
+    <string name="filter_sort_by">SORT BY</string>
+    <string name="filter_code_az">Code A-Z</string>
+    <string name="filter_code_za">Code Z-A</string>
+    <string name="filter_quote_asc">Quote Asc.</string>
+    <string name="filter_quote_desc">Quote Desc.</string>
+    <string name="filter_apply">Apply</string>
+    
+    <!-- Common -->
+    <string name="common_filter">Filter</string>
+    <string name="common_close">Close</string>
+    <string name="common_favorite">Favorite</string>
+    <string name="common_remove">Remove</string>
+    <string name="common_error">Error: %1$s</string>
+    <string name="common_retry">Retry</string>
+    <string name="common_no_favorites">No favorites yet</string>
+    <string name="common_no_currencies">No currencies</string>
+    
+    <!-- Currency selector -->
+    <string name="currency_selector_label">Base Currency</string>
+    
+    <!-- Currency codes -->
+    <string name="currency_usd">USD</string>
+    <string name="currency_eur">EUR</string>
+    <string name="currency_jpy">JPY</string>
+</resources>
